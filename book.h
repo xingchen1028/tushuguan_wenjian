@@ -1,36 +1,23 @@
+//图书类，多了库存 m_stock，借书还书、文件读写、显示的函数声明
+
 #pragma once
-#include<string>
-using namespace std;
-class book
-{
-private:
-	string m_title;
-	string m_author;
-	string m_publisher;
-	string m_ISBN;
-	string m_id;
-	double m_price;
-	bool m_isBorrowed;
-
+#include "Resource.h"
+class Book : public Resource {
+protected:
+    int m_stock;
 public:
-	book();
-	book(string title, string author, string publisher, string ISBN, string id, double price, bool, isBorrowed);
-	string getTitle();
-	string getAuthor();
-	string getPublisher();
-	string getISBN();
-	string getId();
-	double getPrice();
-	bool getIsBorrowed();
+    Book();
+    Book(string title, string author, string publisher, string ISBN, string id, double price, int page, int stock);
 
-	void setTitle(string title);
-	void setAuthor(string author);
-	void setPublisher(string publisher);
-	void setISBN(string ISBN);
-	void setId(string id);
-	void setPrice(double price);
-	void setIsBorrowed(bool isBorrowed);
+    int getStock();
+    void setStock(int num);
 
-	void display();
+    void display()const override;
+    bool borrow() override;
+    bool returnRe() override;
+    void inputinfo() override;
 
+    void saveToFile(ofstream& ofs) const override;
+    void loadFromFile(ifstream& ifs) override;
+    string getType() const override;
 };
