@@ -1,10 +1,11 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "e:\\编程\\图书馆\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\book.cpp",
+        "Source": "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\book.cpp",
         "ProvidedModule": "",
         "Includes": [
-            "e:\\编程\\图书馆\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\book.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\book.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\resource.h",
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\string",
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\yvals_core.h",
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",
@@ -129,7 +130,9 @@
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_xlocinfo_types.hpp",
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\clocale",
             "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\locale.h",
-            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\ostream"
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\ostream",
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\fstream",
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_filebuf.hpp"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

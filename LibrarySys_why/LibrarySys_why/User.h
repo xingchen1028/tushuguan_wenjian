@@ -1,19 +1,17 @@
+//用户基类，保存姓名、ID、已借数量、最大可借数量；声明借书、还书函数
+
 #pragma once
 #include <string>
 #include "BorrowRecord.h"
 using namespace std;
 
-// 前置声明Book，避免循环头文件包含
-class Book;
-
-class User
-{
+class User {
 private:
     string m_name;
-    string m_id;            // 学生学号
-    int m_borrownum;        // 当前已借数量
-    int m_maxnum;           // 最大可借数量
-    BorrowRecord m_records[60]; // 借阅记录数组，最多存60条
+    string m_id;
+    int m_borrownum;
+    int m_maxnum;
+   
 public:
     User();
     User(string name, string id, int borrownum, int maxnum);
@@ -29,10 +27,8 @@ public:
     void setMaxnum(int maxnum);
 
     void display();
-    // 借书：引用传递Book对象
-    bool borrowBook(Book& book);
-    // 还书
-    bool returnBook(Book& book);
-    // 查看借阅记录，修复拼写dispaly→display
     void displayRecords();
+
+    virtual void borrowBook(Resource& book);
+    virtual void returnBook(Resource& book);
 };

@@ -18,7 +18,7 @@
     <ClCompile Include="LibrarySys_why.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="book.cpp">
+    <ClCompile Include="Resource.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="User.cpp">
@@ -27,9 +27,24 @@
     <ClCompile Include="BorrowRecord.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="ElecResource.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Teacher.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Student.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Library.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="book.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="book.h">
+    <ClInclude Include="Resource.h">
       <Filter>头文件</Filter>
     </ClInclude>
     <ClInclude Include="User.h">
@@ -38,5 +53,23 @@
     <ClInclude Include="BorrowRecord.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="ElecResource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Teacher.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Student.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Library.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="book.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram.cd" />
   </ItemGroup>
 </Project>

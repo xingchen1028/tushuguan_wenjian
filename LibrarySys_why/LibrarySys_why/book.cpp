@@ -1,100 +1,24 @@
+//Book 类的 display、borrow、returnRe、文件读写等函数代码
+
 #include "book.h"
-
-// 默认构造
-Book::Book()
+#include <iostream>
+using namespace std;
+Book::Book() : Resource() {
+    m_stock = 0;//无参构造函数，创建空的图书对象。
+}
+Book::Book(string title, string author, string publisher, string ISBN, string id, double price, int page, int stock)
+    :Resource(title, author, publisher, ISBN, id, price, page)
 {
-    m_title = "";
-    m_author = "";
-    m_publisher = "";
-    m_ISBN = "";
-    m_id = "";
-    m_price = 0;
-    m_page = 0;
-    m_isBorrowed = false;
+    m_stock = stock;
+}
+int Book::getStock() { return m_stock; }//`getStock()`：获取当前库存（读库存）
+void Book::setStock(int num) {//`setStock()`：修改库存
+    if (num >= 0) m_stock = num;
 }
 
-// 带参构造，修复bool参数逗号错误，新增页数page
-Book::Book(string title, string author, string publisher, string ISBN, string id, double price, int page, bool isBorrowed)
-{
-    m_title = title;
-    m_author = author;
-    m_publisher = publisher;
-    m_ISBN = ISBN;
-    m_id = id;
-    m_price = price;
-    m_page = page;
-    m_isBorrowed = isBorrowed;
-}
-
-string Book::getTitle()
-{
-    return m_title;
-}
-string Book::getAuthor()
-{
-    return m_author;
-}
-string Book::getPublisher()
-{
-    return m_publisher;
-}
-string Book::getISBN()
-{
-    return m_ISBN;
-}
-string Book::getId()
-{
-    return m_id;
-}
-double Book::getPrice()
-{
-    return m_price;
-}
-int Book::getPage()
-{
-    return m_page;
-}
-bool Book::getIsBorrowed()
-{
-    return m_isBorrowed;
-}
-
-void Book::setTitle(string title)
-{
-    m_title = title;
-}
-void Book::setAuthor(string author)
-{
-    m_author = author;
-}
-void Book::setPublisher(string publisher)
-{
-    m_publisher = publisher;
-}
-void Book::setISBN(string ISBN)
-{
-    m_ISBN = ISBN;
-}
-void Book::setId(string id)
-{
-    m_id = id;
-}
-void Book::setPrice(double price)
-{
-    m_price = price;
-}
-void Book::setPage(int page)
-{
-    m_page = page;
-}
-void Book::setIsBorrowed(bool isBorrowed)
-{
-    m_isBorrowed = isBorrowed;
-}
-
-void Book::display()
-{
-    cout << "====图书信息====" << endl;
+//重写
+void Book::display()const {
+    cout << "====资源信息====" << endl;
     cout << "Title: " << m_title << endl;
     cout << "Author: " << m_author << endl;
     cout << "Publisher: " << m_publisher << endl;
@@ -102,25 +26,35 @@ void Book::display()
     cout << "ID: " << m_id << endl;
     cout << "Price: " << m_price << endl;
     cout << "Pages: " << m_page << endl;
-    if (m_isBorrowed)
-    {
-        cout << "This book is borrowed." << endl;
-    }
+    if (m_stock > 0)
+        cout << "有 图书可借阅，库存：" << m_stock << endl;
     else
+        cout << "无 图书暂无库存，不可借阅" << endl;
+}
+bool Book::borrow() {
+    if (m_stock > 0)
     {
-        cout << "This book is not borrowed." << endl;
+        m_stock--;
+        return true;
     }
+    return false;
+}
+bool Book::returnRe() {
+    m_stock++;
+    return true;
 }
 
-// ISBN合法性校验：简单实现 13位纯数字
-bool Book::checkISBNValid()
-{
-    if (m_ISBN.size() != 13)
-        return false;
-    for (char ch : m_ISBN)
-    {
-        if (!isdigit(ch))
-            return false;
-    }
-    return true;
+//inputinfo ()：录入图书信息
+void Book::inputinfo() {
+    cin >> m_title >> m_author >> m_publisher >> m_ISBN >> m_id >> m_price >> m_page >> m_stock;
+}
+void Book::saveToFile(ofstream& ofs) const {//保存图书到 resource.txt
+    ofs << getType() << " ";
+    ofs << m_title << " " << m_author << " " << m_publisher << " " << m_ISBN << " " << m_id << " " << m_price << " " << m_page << " " << m_stock << endl;
+}
+void Book::loadFromFile(ifstream& ifs) {//从文件读取图书信息
+    ifs >> m_title >> m_author >> m_publisher >> m_ISBN >> m_id >> m_price >> m_page >> m_stock;
+}
+string Book::getType() const {
+    return "Book";
 }

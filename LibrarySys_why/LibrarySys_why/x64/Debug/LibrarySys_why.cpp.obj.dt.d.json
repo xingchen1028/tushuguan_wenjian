@@ -1,7 +1,7 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "e:\\编程\\图书馆\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\librarysys_why.cpp",
+        "Source": "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\librarysys_why.cpp",
         "ProvidedModule": "",
         "Includes": [
             "e:\\windows kits\\10\\include\\10.0.26100.0\\um\\windows.h",
@@ -340,10 +340,19 @@
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\clocale",
             "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\locale.h",
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\ostream",
-            "e:\\编程\\图书馆\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\book.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\resource.h",
             "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\string",
-            "e:\\编程\\图书馆\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\user.h",
-            "e:\\编程\\图书馆\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\borrowrecord.h"
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\fstream",
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_filebuf.hpp",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\book.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\user.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\borrowrecord.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\student.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\teacher.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\elecresource.h",
+            "e:\\编程\\图书馆\\tushuguan02\\tushuguan\\tushuguan_wenjian\\librarysys_why\\librarysys_why\\library.h",
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\vector",
+            "e:\\编程\\图书馆\\开发软件\\01\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_bit_utils.hpp"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
